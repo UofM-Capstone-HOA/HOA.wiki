@@ -1,11 +1,8 @@
 ```
-vagrant up
-vagrant ssh
 cd workspace
-git clone https://github.com/UofM-Capstone-HOA/HOA
-cd HOA
+git pull
 bundle install
-rake db:migrate
+rake db:migrate:reset
 ```
 
 When you begin working on an issue/task, create a new branch. The branch name should start with the issue number, followed by a hyphen delimited short description, e.g. 1-sample-branch.
